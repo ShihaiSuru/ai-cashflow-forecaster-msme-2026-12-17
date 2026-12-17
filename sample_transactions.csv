@@ -1,0 +1,10 @@
+date,type,amount,category,due_date,description
+2026-12-01,inflow,180000,sales,,Customer Alpha - INV-1041
+2026-12-03,outflow,42000,salary,,Staff salaries
+2026-12-05,outflow,28000,rent,,Office rent
+2026-12-08,receivable,95000,invoice,2026-12-20,Customer Beta - INV-1042
+2026-12-10,inflow,65000,upi,,Retail UPI collections
+2026-12-12,outflow,35000,gst,,GST payment
+2026-12-15,receivable,120000,invoice,2026-12-28,Customer Gamma - INV-1043
+2026-12-18,outflow,22000,utilities,,Electricity + internet
+2026-12-22,inflow,40000,sales,,Walk-in sales

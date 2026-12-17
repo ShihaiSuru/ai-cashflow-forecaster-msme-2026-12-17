@@ -1,0 +1,2 @@
+# No external dependencies — pure Python stdlib
+# Ready to extend with pandas, scikit-learn, or LLM APIs as needed
